@@ -11,7 +11,7 @@ BuildArch:      noarch
 %global debug_package %{nil}
 BuildRequires:  make
 
-Requires:       papirus-icon-theme
+Requires:       papirus-icon-theme-dark
 Requires:       ayu-theme
 Requires:       fonts-nerd-font-dejavusansmono >= 3.5.1
 Requires:       slick-greeter
@@ -36,5 +36,5 @@ Branding relating to Regolith for LightDM
 /usr/share/lightdm/lightdm.conf.d/60-regolith-default-session.conf
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 1.4.0-1
+* Sun Dec 06 2026 Joseph Moon <joemoonmeta@meta.com> - 1.4.0-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
