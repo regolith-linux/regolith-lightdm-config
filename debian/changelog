@@ -1,3 +1,16 @@
+regolith-lightdm-config (1.4.1) jammy; urgency=medium
+
+  [ Joseph Moon ]
+  * fedora: add generated Makefile with DESTDIR-aware install targets
+  * fedora: add generated RPM spec and COPR build entry point
+  * fix: unquote the slick-greeter settings so they apply
+  * fedora: build with Packit (PR checks, unstable on push, testing on release)
+
+  [ Carlos Fernandez ]
+  * fedora: regenerate packaging with the updated generator
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Wed, 30 Dec 2026 08:39:36 -0800
+
 regolith-lightdm-config (1.4.0) jammy; urgency=medium
 
   [ rego-port-bot ]
